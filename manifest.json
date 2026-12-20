@@ -1,0 +1,54 @@
+{
+  "id": "./",
+  "name": "HPRC — Marksheets PDF Studio",
+  "short_name": "HPRC",
+  "description": "On-device Holistic Progress Report Card (HPRC) & Marksheets PDF Studio with 5-in-1 A4 duplex booklet, 2-in-1, Extract, and Combine modes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0d7a5f",
+  "lang": "bn",
+  "categories": [
+    "education",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshots/wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "HPRC Desktop View"
+    },
+    {
+      "src": "./screenshots/narrow.png",
+      "sizes": "540x960",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "HPRC Mobile View"
+    }
+  ]
+}
